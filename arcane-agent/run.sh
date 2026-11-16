@@ -12,11 +12,11 @@ if [[ -z "${ARCANE_MANAGER_API_URL}" || -z "${ARCANE_AGENT_TOKEN}" ]]; then
 fi
 
 ARCANE_AGENT_TRANSPORT="$(bashio::config 'transport')"
-ENVIRONMENT="$(bashio::config 'environment')"
+ARCANE_ENVIRONMENT="$(bashio::config 'environment')"
 [[ -z "${ARCANE_AGENT_TRANSPORT}" || "${ARCANE_AGENT_TRANSPORT}" == "null" ]] && ARCANE_AGENT_TRANSPORT=auto
 
 export ARCANE_AGENT=true ARCANE_AGENT_TOKEN ARCANE_MANAGER_API_URL ARCANE_AGENT_TRANSPORT
-[[ -n "${ENVIRONMENT}" && "${ENVIRONMENT}" != "null" ]] && export ENVIRONMENT
+[[ -n "${ARCANE_ENVIRONMENT}" && "${ARCANE_ENVIRONMENT}" != "null" ]] && export ARCANE_ENVIRONMENT
 
 bashio::log.info "Starting Arcane Agent (transport: ${ARCANE_AGENT_TRANSPORT})"
 mkdir -p /app/data
