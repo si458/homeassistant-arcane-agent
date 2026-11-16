@@ -6,20 +6,16 @@ slug: "arcane-agent"
 init: false
 stdin: true
 docker_api: true
-ports:
-  3553/tcp: 3553
 options:
   manager_api_url: ""
   agent_token: ""
-  mode: direct
+  transport: auto
   environment: production
-  listen: ""
 schema:
   manager_api_url: str
   agent_token: password
-  mode: list(direct|edge)
+  transport: list(auto|grpc|websocket)
   environment: str?
-  listen: str?
 map:
   - type: app_config
     path: /app/data

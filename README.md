@@ -1,7 +1,7 @@
 # Arcane Agent for Home Assistant
 
 This repository provides a Home Assistant app that runs the official Arcane Agent
-in direct mode.
+(v3).
 
 ## Install
 

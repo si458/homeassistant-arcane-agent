@@ -7,16 +7,12 @@ configuration:
   agent_token:
     name: Arcane Agent Token
     description: >-
-      Token generated for this environment in Arcane
-  mode:
-    name: Agent mode
+      Agent API key or enrollment token (arc_etkn_...) generated in Arcane
+  transport:
+    name: Transport
     description: >-
-      direct listens on port 3553 for the manager to connect; edge polls the manager (no inbound port needed)
+      How the agent connects to the manager: auto (default), grpc or websocket
   environment:
     name: Environment
     description: >-
       Environment name (for example production)
-  listen:
-    name: Listen address
-    description: >-
-      Optional listen address for direct mode (for example 127.0.0.1)

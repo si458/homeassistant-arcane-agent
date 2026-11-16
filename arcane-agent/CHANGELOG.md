@@ -1,3 +1,10 @@
+# 2026-11-16 - 3.0.1
+
+- Update Arcane Agent to v3.0.1.
+- Use v3 agent environment variables (`ARCANE_AGENT`, `ARCANE_AGENT_TOKEN`, `ARCANE_MANAGER_API_URL`, `ARCANE_AGENT_TRANSPORT`).
+- Remove direct mode, edge polling, the `mode` and `listen` options and port 3553 (removed upstream in v3).
+- Add `transport` option (`auto`, `grpc`, `websocket`).
+
 # 2026-09-25
 
 intial takeover from https://github.com/matthewhadley/homeassistant-beszel-agent/blob/master/beszel-agent/ 
