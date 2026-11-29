@@ -1,6 +1,6 @@
 name: "Arcane-Agent"
 description: "Arcane-Agent for Home Assistant"
-url: "https://github.com/traukainehm/homeassistant-arcane-agent"
+url: "https://github.com/si458/homeassistant-arcane-agent"
 version: "3.2.0"
 slug: "arcane-agent"
 init: false
