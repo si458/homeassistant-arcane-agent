@@ -1,7 +1,7 @@
 name: "Arcane-Agent"
 description: "Arcane-Agent for Home Assistant"
 url: "https://github.com/si458/homeassistant-arcane-agent"
-version: "3.4.1"
+version: "3.4.2"
 slug: "arcane-agent"
 init: false
 stdin: true
