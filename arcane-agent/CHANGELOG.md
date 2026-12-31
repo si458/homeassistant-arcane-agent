@@ -1,3 +1,7 @@
+# 2026-12-31 - 3.6.0
+
+- Update Arcane Agent to v3.6.0.
+
 # 2026-12-28 - 3.5.1
 
 - Update Arcane Agent to v3.5.1.
